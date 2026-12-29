@@ -2550,7 +2550,7 @@
 	)
 	(hierarchical_label "SENSE_SDA"
 		(shape bidirectional)
-		(at 133.35 77.47 0)
+		(at 133.35 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2572,7 +2572,7 @@
 	)
 	(hierarchical_label "SENSE_SCL"
 		(shape bidirectional)
-		(at 133.35 74.93 0)
+		(at 133.35 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)

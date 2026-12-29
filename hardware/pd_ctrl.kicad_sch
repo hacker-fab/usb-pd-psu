@@ -3746,6 +3746,12 @@
 		(uuid "6edf2c51-f1ee-4363-a595-86187b8d2463")
 	)
 	(junction
+		(at 92.71 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75aba274-0428-428c-a134-bef8823d42d3")
+	)
+	(junction
 		(at 71.12 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3854,10 +3860,10 @@
 		(uuid "e16b3b01-328f-4ec3-a9b2-78c9689b6dbe")
 	)
 	(junction
-		(at 95.25 46.99)
+		(at 93.98 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "eb74d7b4-e9b3-4c00-87a1-f3aa1ac5c4b3")
+		(uuid "e8d593dc-e09e-4db2-85dd-16f515d119ba")
 	)
 	(junction
 		(at 57.15 127)
@@ -3931,6 +3937,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 54.61) (xy 86.36 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01703939-1907-4000-9e0a-5440b7e0b38b")
+	)
+	(wire
+		(pts
 			(xy 173.99 120.65) (xy 181.61 120.65)
 		)
 		(stroke
@@ -3981,16 +3997,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 46.99) (xy 95.25 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07f75ad9-2d2c-4749-bbf2-65d04dcecc23")
-	)
-	(wire
-		(pts
 			(xy 233.68 50.8) (xy 233.68 49.53)
 		)
 		(stroke
@@ -4038,16 +4044,6 @@
 			(type default)
 		)
 		(uuid "0bc755bd-530e-4140-9ff2-690fed973cff")
-	)
-	(wire
-		(pts
-			(xy 95.25 44.45) (xy 95.25 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bebe4a9-44d6-437b-b274-6a5dc1bf1c10")
 	)
 	(wire
 		(pts
@@ -4401,13 +4397,23 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 52.07) (xy 86.36 52.07)
+			(xy 95.25 52.07) (xy 92.71 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "366dfe01-b768-4025-b0bf-6d790471163c")
+	)
+	(wire
+		(pts
+			(xy 92.71 52.07) (xy 86.36 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3728493e-da02-4754-8052-6a8cc9ace0fa")
 	)
 	(wire
 		(pts
@@ -4468,6 +4474,16 @@
 			(type default)
 		)
 		(uuid "3bc86705-86e2-44e5-84ce-78bdcbdd8580")
+	)
+	(wire
+		(pts
+			(xy 92.71 44.45) (xy 92.71 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c2a91a0-3729-4840-b0f9-cd648679da3f")
 	)
 	(wire
 		(pts
@@ -4631,16 +4647,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 48.26) (xy 78.74 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5771a5be-71b6-4a5b-9da8-332e6b915b0f")
-	)
-	(wire
-		(pts
 			(xy 181.61 101.6) (xy 181.61 113.03)
 		)
 		(stroke
@@ -4658,6 +4664,16 @@
 			(type default)
 		)
 		(uuid "57e18ddf-bb47-4273-9876-74372d2ed616")
+	)
+	(wire
+		(pts
+			(xy 95.25 46.99) (xy 93.98 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "588789b8-59bb-4e48-9fb2-f8cfb852798f")
 	)
 	(wire
 		(pts
@@ -4881,7 +4897,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 54.61) (xy 86.36 54.61)
+			(xy 95.25 54.61) (xy 93.98 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4968,6 +4984,16 @@
 			(type default)
 		)
 		(uuid "8758c138-6dfc-4ad5-8660-a68bf8e73a23")
+	)
+	(wire
+		(pts
+			(xy 93.98 46.99) (xy 93.98 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87757f0d-f3b6-4bee-a245-929a170df096")
 	)
 	(wire
 		(pts
@@ -5688,6 +5714,16 @@
 			(type default)
 		)
 		(uuid "f4d9741e-25a6-404f-bd76-586e859a893c")
+	)
+	(wire
+		(pts
+			(xy 95.25 44.45) (xy 92.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5714080-97a6-4202-9de6-b24e5388f018")
 	)
 	(wire
 		(pts
@@ -6828,7 +6864,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "0.1uF"
 			(at 195.58 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6872,7 +6908,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22367830"
+		(property "LCSC" "C49678"
 			(at 191.77 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11289,83 +11325,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 78.74 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb0314e2-9066-46d7-9d0a-5e2c71d4b60c")
-		(property "Reference" "#PWR07"
-			(at 78.74 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 52.324 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b741b3ca-0f8a-485d-9225-118f7860cbea")
-		)
-		(instances
-			(project "pd_psu"
-				(path "/74de054a-0e92-4ba7-ad38-e4a37448ad4b/7e42bddb-f452-4616-8888-5d9f320f37d7"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 133.35 182.88 0)
 		(unit 1)
@@ -13262,7 +13221,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FM24C64B"
+		(property "Value" "CAT24C256WI-GT3"
 			(at 101.092 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13284,7 +13243,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.cypress.com/file/41651/download"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C79987.pdf"
 			(at 100.33 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13295,7 +13254,7 @@
 				)
 			)
 		)
-		(property "Description" "64Kb serial FRAM nonvolatile Memory, SOIC-8"
+		(property "Description" "256Kb serial FRAM nonvolatile Memory, SOIC-8"
 			(at 100.33 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13306,7 +13265,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C79988"
+		(property "LCSC" "C79987"
 			(at 100.33 129.54 0)
 			(hide yes)
 			(show_name no)
